@@ -53,9 +53,11 @@ Dashboard tidak memerlukan internet saat dijalankan (Chart.js sudah disertakan d
    - SPASI: ambil gambar referensi
    - tarik kotak ROI dari **dasar botol** sampai atas, lalu ENTER
    - klik ketinggian batas **Waspada**, lalu batas **Siaga** (lebih tinggi), lalu **S** untuk menyimpan
-5. **`run.bat`**: browser membuka http://localhost:8000/operator.
-   Login operator: `operator` / `ews2026`. Halaman publik: http://localhost:8000
-6. Tuang air perlahan: NORMAL → WASPADA → SIAGA, masing-masing setelah stabil 5 detik.
+5. **`atur_sandi.bat`** (cukup sekali, atau saat ingin mengganti kata sandi): ketik kata sandi operator.
+   Hanya hash PBKDF2 ber-salt-nya yang disimpan di `config/config.yaml`, yang tidak ikut diunggah ke repositori.
+6. **`run.bat`**: browser membuka http://localhost:8000/operator.
+   Login dengan nama pengguna `operator` dan kata sandi dari langkah 5. Halaman publik: http://localhost:8000
+7. Tuang air perlahan: NORMAL → WASPADA → SIAGA, masing-masing setelah stabil 5 detik.
 
 Berhenti: klik jendela server, tekan **Ctrl+C**.
 

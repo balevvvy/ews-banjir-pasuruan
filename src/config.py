@@ -20,6 +20,7 @@ DEFAULTS = {
     "detection": {"sensitivity": 30, "blur_size": 21, "debounce_sec": 5, "process_fps": 15},
     "ptz": {"enabled": False, "ip": "", "username": "", "password": "", "channel": 0},
     "server": {"reading_interval_sec": 5},
+    "auth": {"operator_username": "operator", "operator_password_hash": ""},
 }
 
 

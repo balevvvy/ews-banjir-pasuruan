@@ -15,7 +15,7 @@
 2. HP: buka DroidCam, sambungkan USB. Laptop: DroidCam Client → USB → **Start**.
 3. `kalibrasi.bat` dengan botol **kosong**: SPASI → tarik kotak dari dasar botol → ENTER →
    klik batas Waspada → klik batas Siaga → **S**.
-4. `run.bat` → login `operator` / `ews2026`.
+4. `run.bat` → login `operator` dengan kata sandi yang diatur lewat `atur_sandi.bat`.
 
 Jika kamera bermasalah, gunakan rekaman latihan: ubah `camera.source` di `config/config.yaml`
 menjadi path file `rekaman_..._raw.mp4`, lalu jalankan ulang `run.bat`.

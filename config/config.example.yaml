@@ -29,3 +29,9 @@ ptz:
 
 server:
   reading_interval_sec: 5   # jeda simpan pembacaan ke database
+
+auth:
+  # Login halaman operator. Jangan isi kata sandi di sini; jalankan atur_sandi.bat,
+  # yang menyimpan hanya hash PBKDF2-SHA256 ber-salt ke config/config.yaml.
+  operator_username: "operator"
+  operator_password_hash: ""
